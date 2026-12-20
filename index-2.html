@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanskrit for Yoga · Flashcards</title>
+<meta name="description" content="Flashcards for Sanskrit yoga root words, full pose names, pranayama and the Sun Salutation, with pronunciation, Devanagari, and meanings in English, French, Arabic and Nepali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow" id="tEyebrow"></div>
+    <h1 id="tTitle"></h1>
+    <p class="sub"><span id="tSub1"></span><br><span id="tSub2"></span></p>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" data-tab="roots"></button>
+    <button class="tab" role="tab" data-tab="poses"></button>
+    <button class="tab" role="tab" data-tab="sun"></button>
+    <button class="tab" role="tab" data-tab="sheet"></button>
+  </div>
+
+  <div class="toolbar">
+    <span class="lbl" id="tLang"></span>
+    <div class="seg" role="group" aria-label="Language" id="langSeg"></div>
+  </div>
+
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+
+  <div id="studyArea">
+  <div class="toolbar">
+    <div class="seg" role="group" aria-label="Card direction">
+      <button id="dirSan" aria-pressed="true"></button>
+      <button id="dirEng" aria-pressed="false"></button>
+    </div>
+    <button class="ghost" id="shuffle"></button>
+    <button class="ghost" id="inOrder"></button>
+    <label class="toggle"><input type="checkbox" id="hideKnown"> <span id="tHideKnown"></span></label>
+  </div>
+
+  <div id="overviewWrap"></div>
+
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+  <div class="meta"><span id="count"></span><span id="knownCount"></span></div>
+
+  <div id="stage"></div>
+  </div>
+
+  <div id="sheet" hidden></div>
+
+  <footer id="footer"></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
