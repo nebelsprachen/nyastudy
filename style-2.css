@@ -236,3 +236,14 @@ body[data-lang="ne"] :is(.sheet-table th, .sheet-tips b, .sheet-decode b), body[
   .sheet-table td.s { white-space: normal; min-width: 110px; }
   .sheet-table th:last-child, .sheet-table td:last-child { width: 40%; }
 }
+/* Phones: wrap rows so every option stays visible */
+@media (max-width: 600px) {
+  .tabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; border-radius: 18px; gap: 4px; }
+  .tab { white-space: normal; padding: 10px 8px; text-align: center; border-radius: 14px; }
+  .toolbar:has(#langSeg) { flex-direction: column; gap: 6px; }
+  #langSeg { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; border-radius: 14px; }
+  #langSeg button { padding: 10px 4px; border-radius: 10px; }
+  .seg { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .seg::-webkit-scrollbar { display: none; }
+  .seg button { white-space: nowrap; }
+}
