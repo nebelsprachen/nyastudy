@@ -99,7 +99,7 @@ const RAW = [
   ["Pranayama terms","jalandhara","जालन्धर","jah-lun-DAH-rah","holding the net; the chin lock","« tenir le filet » ; verrou du menton","«الإمساك بالشبكة»؛ قفل الذقن","जाल समात्ने; चिउँडो बन्ध","Jalandhara Bandha (chin drawn toward the chest, used with breath holds)"],
   // Breathing practices
   ["Breathing practices","Ujjayi","उज्जायी","oo-JAI-yee","victorious","victorieux","المنتصر","विजयी","Breathe in and out through the nose with a slight narrowing at the back of the throat, making a soft ocean sound. Slows and steadies the breath; used throughout vinyasa practice."],
-  ["Breathing practices","Nadi Shodhana","नाडी शोधन","NAH-dee SHOHD-hah-nah","channel cleansing","purification des canaux","تنقية القنوات","नाडी शुद्धि","Alternate nostril breathing. Close the right nostril and inhale left; close the left and exhale right; inhale right; switch and exhale left. That is one round. Calming and balancing."],
+  ["Breathing practices","Nadi Shodhana","नाडी शोधन","NAH-dee SHOHD-hah-nah","channel cleansing","purification des canaux","تنقية القنوات","नाडी शुद्धि","Alternate nostril breathing. Close the right nostril and inhale left; close the left and exhale right; inhale right; switch and exhale left. That is one round. Calming and balancing. In yoga tradition it balances Ida and Pingala."],
   ["Breathing practices","Anuloma Viloma","अनुलोम विलोम","uh-noo-LOH-mah vee-LOH-mah","with the grain and against the grain","dans le sens et à contre-sens","مع الاتجاه وعكسه","अनुलोम विलोम (सिधा र उल्टो)","Another name for alternate nostril breathing, often taught as the version without breath holds."],
   ["Breathing practices","Kapalabhati","कपालभाति","kah-pah-lah-BAH-tee","shining skull","crâne lumineux","الجمجمة المضيئة","चम्किलो कपाल","Short, sharp exhales through the nose made by snapping the belly in; each inhale happens on its own. Energizing and warming.","Avoid if pregnant, or with high blood pressure, heart conditions, recent abdominal surgery or a hernia."],
   ["Breathing practices","Bhastrika","भस्त्रिका","BUS-tree-kah","bellows","soufflet","منفاخ","भाथी","Strong, equal inhales and exhales through the nose, pumping like a blacksmith’s bellows. Very energizing.","Same cautions as Kapalabhati; stop if you feel dizzy."],
@@ -107,10 +107,17 @@ const RAW = [
   ["Breathing practices","Sitali","शीतली","SHEE-tah-lee","cooling","rafraîchissant","المُبرِّد","शीतल","Curl the tongue into a tube, inhale slowly through it, then close the mouth and exhale through the nose. Cooling and calming."],
   ["Breathing practices","Sitkari","सीत्कारी","SEET-kah-ree","hissing breath","souffle sifflant","النَّفَس الهامس","सी-सी गर्ने श्वास","Teeth lightly together, lips parted; inhale through the teeth with a soft hiss, then exhale through the nose. The cooling breath for people who can’t curl the tongue."],
   ["Breathing practices","Dirgha Pranayama","दीर्घ प्राणायाम","DEER-gah prah-nah-YAH-mah","long breath","souffle long","النَّفَس الطويل","लामो श्वास","Three-part breath. Inhale into the belly, then the ribs, then the upper chest; exhale in reverse. Teaches full use of the diaphragm; a good first practice."],
-  ["Breathing practices","Surya Bhedana","सूर्य भेदन","SOOR-yah BAY-dah-nah","sun piercing","percer le soleil","اختراق الشمس","सूर्य भेदन (दायाँ नासिका)","Inhale through the right nostril, exhale through the left, and repeat. Traditionally warming and energizing."],
-  ["Breathing practices","Chandra Bhedana","चन्द्र भेदन","CHUN-drah BAY-dah-nah","moon piercing","percer la lune","اختراق القمر","चन्द्र भेदन (देब्रे नासिका)","Inhale through the left nostril, exhale through the right, and repeat. Traditionally cooling and calming."],
+  ["Breathing practices","Surya Bhedana","सूर्य भेदन","SOOR-yah BAY-dah-nah","sun piercing","percer le soleil","اختراق الشمس","सूर्य भेदन (दायाँ नासिका)","Inhale through the right nostril, exhale through the left, and repeat. Traditionally warming and energizing. It works through Pingala, the right, solar channel."],
+  ["Breathing practices","Chandra Bhedana","चन्द्र भेदन","CHUN-drah BAY-dah-nah","moon piercing","percer la lune","اختراق القمر","चन्द्र भेदन (देब्रे नासिका)","Inhale through the left nostril, exhale through the right, and repeat. Traditionally cooling and calming. It works through Ida, the left, lunar channel."],
   ["Breathing practices","Sama Vritti","सम वृत्ति","SUH-mah VRIT-tee","equal movement","mouvement égal","حركة متساوية","बराबर गति","Inhale and exhale for the same count, for example 4 in and 4 out. Adding equal holds after each gives “box breathing”. Steadying and focusing."],
-  ["Breathing practices","Visama Vritti","विषम वृत्ति","vih-SHUH-mah VRIT-tee","unequal movement","mouvement inégal","حركة غير متساوية","असमान गति","Inhale and exhale for different counts, most often with a longer exhale (for example 4 in, 6 to 8 out) to shift the body toward rest."]
+  ["Breathing practices","Visama Vritti","विषम वृत्ति","vih-SHUH-mah VRIT-tee","unequal movement","mouvement inégal","حركة غير متساوية","असमान गति","Inhale and exhale for different counts, most often with a longer exhale (for example 4 in, 6 to 8 out) to shift the body toward rest."],
+  ["Nadis & energy", "Ida", "इडा", "EE-dah", "the left, lunar channel", "le canal gauche, lunaire", "القناة اليسرى القمرية", "देब्रे, चन्द्र नाडी", "In yoga tradition, the energy channel that runs up the left side of the spine and ends at the left nostril. Linked with the moon, coolness, rest and calm."],
+  ["Nadis & energy", "Pingala", "पिङ्गला", "PING-gah-lah", "the right, solar channel", "le canal droit, solaire", "القناة اليمنى الشمسية", "दायाँ, सूर्य नाडी", "In yoga tradition, the energy channel that runs up the right side of the spine and ends at the right nostril. Linked with the sun, warmth, energy and action."],
+  ["Nadis & energy", "Sushumna", "सुषुम्ना", "soo-SHOOM-nah", "the central channel", "le canal central", "القناة المركزية", "बीचको नाडी", "In yoga tradition, the main channel running straight up the centre of the spine, from its base to the crown of the head. Ida and Pingala spiral around it; when they are balanced, breath and mind become steady."],
+  ["Bandhas (locks)", "Mula Bandha", "मूल बन्ध", "MOO-lah BUN-dah", "root lock", "verrou racine", "قفل الجذر", "मूल बन्ध (जराको ताल्चा)", "Gently lift and draw in the pelvic floor, the muscles you would use to stop the flow of urine. Hold it lightly while breathing normally, then release."],
+  ["Bandhas (locks)", "Uddiyana Bandha", "उड्डीयान बन्ध", "oo-dee-YAH-nah BUN-dah", "abdominal lock (flying up)", "verrou abdominal (envol)", "قفل البطن (الارتفاع)", "उड्डीयान बन्ध (पेटको ताल्चा)", "On an empty stomach, exhale fully and hold the breath out. Draw the belly in and up under the ribs. Release the belly before you inhale again.", "Avoid if pregnant, during menstruation, or with high blood pressure, heart conditions, hernia or ulcers."],
+  ["Bandhas (locks)", "Jalandhara Bandha", "जालन्धर बन्ध", "jah-lun-DAH-rah BUN-dah", "chin lock", "verrou du menton", "قفل الذقن", "चिउँडो बन्ध", "Sit tall, lengthen the back of the neck and draw the chin down toward the top of the breastbone. Used while holding the breath; lift the head before you breathe again."],
+  ["Bandhas (locks)", "Maha Bandha", "महा बन्ध", "MAH-hah BUN-dah", "the great lock (all three)", "le grand verrou (les trois)", "القفل العظيم (الثلاثة معاً)", "महा बन्ध (तीनै सँगै)", "After a full exhale, hold the breath out and apply the chin lock, the belly lock and the root lock together. Release them in reverse order, lift the head, then inhale. Learn it with a teacher.", "Avoid if pregnant, during menstruation, or with high blood pressure, heart conditions, hernia or ulcers."]
 ];
 
 /* Full pose names: category, name, Devanagari, pronunciation, English, French, Arabic, Nepali, word-by-word breakdown */
@@ -182,7 +189,7 @@ const SUN = [
   ["Classical (12 steps)",9,"Ashwa Sanchalanasana","अश्वसञ्चलनासन","USH-vah sun-chah-lah-NAH-sah-nah","Equestrian Pose (Low Lunge)","Posture du cavalier (fente basse)","وضعية الفارس (الاندفاع المنخفض)","घोडचढी आसन (तल्लो लन्ज)","Inhale","Step the right foot forward between the hands, left knee down. Lift the chest."],
   ["Classical (12 steps)",10,"Padahastasana","पादहस्तासन","pah-dah-hus-TAH-sah-nah","Hand-to-Foot Pose","Posture mains aux pieds","وضعية اليدين إلى القدمين","हात-खुट्टा आसन","Exhale","Step the left foot forward to meet the right and fold over the legs."],
   ["Classical (12 steps)",11,"Hasta Uttanasana","हस्त उत्तानासन","HUS-tah oot-tah-NAH-sah-nah","Raised Arms Pose","Posture des bras levés","وضعية رفع الذراعين","हात उठाउने आसन","Inhale","Rise up with a long spine, arms overhead, into a gentle backbend."],
-  ["Classical (12 steps)",12,"Pranamasana","प्रणामासन","prah-nah-MAH-sah-nah","Prayer Pose","Posture de la prière","وضعية التحية","प्रणाम आसन","Exhale","Return to standing with palms at the heart. Repeat on the other side, leading with the left leg in steps 4 and 9."],
+  ["Classical (12 steps)",12,"Tadasana","ताडासन","tah-DAH-sah-nah","Mountain Pose","Posture de la montagne","وضعية الجبل","पहाड आसन","Exhale","Straighten up and lower the arms to your sides, standing in Mountain Pose. Repeat on the other side, leading with the left leg in steps 4 and 9."],
   ["Sun Salutation A (Ashtanga)",0,"Samasthiti","समस्थिति","suh-mus-TEE-tee","Equal Standing","Position debout équilibrée","الوقوف المتوازن","समान उभाइ","Breathe","Stand with feet together, arms by your sides, weight even on both feet."],
   ["Sun Salutation A (Ashtanga)",1,"Urdhva Hastasana","ऊर्ध्वहस्तासन","OORD-vah hus-TAH-sah-nah","Upward Hands Pose","Posture des mains vers le haut","وضعية اليدين للأعلى","माथि हात आसन","Inhale","Sweep the arms overhead, palms together, and look up at the thumbs."],
   ["Sun Salutation A (Ashtanga)",2,"Uttanasana","उत्तानासन","oot-tah-NAH-sah-nah","Standing Forward Fold","Flexion avant debout","الانحناء الأمامي وقوفاً","उभिएर अगाडि झुक्ने आसन","Exhale","Fold forward and bring the hands beside the feet."],
@@ -230,7 +237,10 @@ const TR_ROOTS = {
   "Anuloma Viloma":["mit und gegen den Strich","a favor y en contra de la corriente"], "Kapalabhati":["leuchtender Schädel","cráneo brillante"],
   "Bhastrika":["Blasebalg","fuelle"], "Bhramari":["Biene","abeja"], "Sitali":["kühlend","refrescante"], "Sitkari":["zischender Atem","respiración sibilante"],
   "Dirgha Pranayama":["langer Atem","respiración larga"], "Surya Bhedana":["Durchbohren der Sonne","perforación del sol"],
-  "Chandra Bhedana":["Durchbohren des Mondes","perforación de la luna"], "Sama Vritti":["gleiche Bewegung","movimiento igual"], "Visama Vritti":["ungleiche Bewegung","movimiento desigual"]
+  "Chandra Bhedana":["Durchbohren des Mondes","perforación de la luna"], "Sama Vritti":["gleiche Bewegung","movimiento igual"], "Visama Vritti":["ungleiche Bewegung","movimiento desigual"],
+  "Ida":["der linke, lunare Kanal","el canal izquierdo, lunar"], "Pingala":["der rechte, solare Kanal","el canal derecho, solar"], "Sushumna":["der zentrale Kanal","el canal central"],
+  "Mula Bandha":["Wurzelverschluss","cierre de la raíz"], "Uddiyana Bandha":["Bauchverschluss (Emporfliegen)","cierre abdominal (elevarse)"],
+  "Jalandhara Bandha":["Kinnverschluss","cierre de la barbilla"], "Maha Bandha":["der große Verschluss (alle drei)","el gran cierre (los tres)"]
 };
 
 /* Memory hooks for root words. Most are sound-alike tricks, not real word histories; (real link) marks a genuine shared origin. */
@@ -336,7 +346,14 @@ const MNEMONICS = {
   "Surya Bhedana":"SUN rises on the RIGHT: in through the right nostril.",
   "Chandra Bhedana":"The moon is LEFT in the night sky: in through the left nostril.",
   "Sama Vritti":"SAME in, SAME out.",
-  "Visama Vritti":"Vi-sama = NOT the same: a longer exhale."
+  "Visama Vritti":"Vi-sama = NOT the same: a longer exhale.",
+  "Ida":"Ida = Left, Lunar, Lull: the cooling, calming channel on the left.",
+  "Pingala":"PINGala PINGs you awake: the warming, energizing channel on the right.",
+  "Sushumna":"SUSHumna = “shush” down the middle: the quiet central channel of the spine.",
+  "Mula Bandha":"Mula = root: the lock at the root of the body.",
+  "Uddiyana Bandha":"Uddiyana = flying up: the belly flies up under the ribs.",
+  "Jalandhara Bandha":"JAW-LANDhara: your jaw lands toward your chest.",
+  "Maha Bandha":"Maha = great: all three locks together, chin, belly and root."
 };
 
 /* German and Spanish names for full poses: name -> [German, Spanish] */
@@ -389,7 +406,7 @@ const SUN_WORDS = {
 
 /* One memory trick for each whole sequence */
 const SEQ_MNEMONIC = {
-  "Classical (12 steps)":"It’s a mirror: steps 9–12 repeat steps 1–4 in reverse. The middle is “Plank, Eight points, Cobra, Dog”. Breath rule: lift or open = inhale, fold or lower = exhale.",
+  "Classical (12 steps)":"Steps 9–11 retrace steps 4, 3 and 2 in reverse. The middle (5–8) is “Plank, Eight points, Cobra, Dog”. You start in Prayer and finish standing in Mountain. Breath rule: lift or open = inhale, fold or lower = exhale.",
   "Sun Salutation A (Ashtanga)":"“Reach, Fold, Half, Low, Up, Down”, then rewind: Half, Fold, Reach, Stand. Breath rule: lift or open = inhale, fold or lower = exhale."
 };
 
@@ -539,6 +556,364 @@ const UI = {
     ]
   }
 };
+
+/* Muscles each Sun Salutation pose stretches and strengthens: pose -> lang -> [stretches, strengthens] */
+const MUSCLES = {
+ "Pranamasana": {
+  "en": [
+   "",
+   "Feet, legs and core: the muscles that hold you upright. Pressing the palms engages the chest and arms."
+  ],
+  "fr": [
+   "",
+   "Pieds, jambes et sangle abdominale : les muscles qui vous tiennent droit. Presser les paumes engage les pectoraux et les bras."
+  ],
+  "de": [
+   "",
+   "Füße, Beine und Rumpf: die Muskeln, die dich aufrecht halten. Das Zusammendrücken der Handflächen aktiviert Brust und Arme."
+  ],
+  "es": [
+   "",
+   "Pies, piernas y core: los músculos que te mantienen erguido. Presionar las palmas activa el pecho y los brazos."
+  ],
+  "ar": [
+   "",
+   "القدمان والساقان وعضلات الجذع: العضلات التي تُبقيك منتصباً. ضغط الكفّين يشغّل عضلات الصدر والذراعين."
+  ],
+  "ne": [
+   "",
+   "खुट्टा, तिघ्रा र पेट-कम्मरका मांसपेशी: तपाईंलाई सिधा राख्ने मांसपेशी। हत्केला थिच्दा छाती र पाखुराका मांसपेशी सक्रिय हुन्छन्।"
+  ]
+ },
+ "Samasthiti": {
+  "en": [
+   "",
+   "Arches of the feet, legs, glutes and core: the muscles that keep you upright and balanced."
+  ],
+  "fr": [
+   "",
+   "Voûte plantaire, jambes, fessiers et sangle abdominale : les muscles de l’équilibre et de la posture droite."
+  ],
+  "de": [
+   "",
+   "Fußgewölbe, Beine, Gesäß und Rumpf: die Muskeln für einen aufrechten, ausbalancierten Stand."
+  ],
+  "es": [
+   "",
+   "Arco del pie, piernas, glúteos y core: los músculos que te mantienen erguido y en equilibrio."
+  ],
+  "ar": [
+   "",
+   "قوس القدم والساقان والأرداف وعضلات الجذع: عضلات الوقوف المستقيم والتوازن."
+  ],
+  "ne": [
+   "",
+   "पैतालाको खाल्डो, खुट्टा, नितम्ब र पेट-कम्मरका मांसपेशी: सिधा र सन्तुलित उभिन चाहिने मांसपेशी।"
+  ]
+ },
+ "Hasta Uttanasana": {
+  "en": [
+   "Abdominals, chest, front of the shoulders, hip flexors and the sides of the back (lats).",
+   "Back extensors (the muscles along the spine), shoulders and glutes."
+  ],
+  "fr": [
+   "Abdominaux, pectoraux, avant des épaules, fléchisseurs de la hanche et côtés du dos (grands dorsaux).",
+   "Érecteurs du rachis (muscles le long de la colonne), épaules et fessiers."
+  ],
+  "de": [
+   "Bauchmuskeln, Brust, vordere Schultern, Hüftbeuger und Rückenseiten (Latissimus).",
+   "Rückenstrecker (Muskeln entlang der Wirbelsäule), Schultern und Gesäß."
+  ],
+  "es": [
+   "Abdominales, pecho, parte delantera de los hombros, flexores de la cadera y costados de la espalda (dorsales).",
+   "Erectores de la columna (músculos a lo largo de la columna), hombros y glúteos."
+  ],
+  "ar": [
+   "عضلات البطن والصدر ومقدمة الكتفين والعضلات المثنية للورك وجانبا الظهر (العضلة الظهرية العريضة).",
+   "العضلات الناصبة للفقار (على طول العمود الفقري) والكتفان والأرداف."
+  ],
+  "ne": [
+   "पेट, छाती, काँधको अगाडिको भाग, कम्मर खुम्च्याउने मांसपेशी (हिप फ्लेक्सर) र ढाडका छेउ (ल्याट्स)।",
+   "मेरुदण्डसँगका मांसपेशी, काँध र नितम्ब।"
+  ]
+ },
+ "Urdhva Hastasana": {
+  "en": [
+   "Sides of the body and back (lats), shoulders and chest.",
+   "Shoulders, upper back and core."
+  ],
+  "fr": [
+   "Côtés du corps et du dos (grands dorsaux), épaules et pectoraux.",
+   "Épaules, haut du dos et sangle abdominale."
+  ],
+  "de": [
+   "Körper- und Rückenseiten (Latissimus), Schultern und Brust.",
+   "Schultern, oberer Rücken und Rumpf."
+  ],
+  "es": [
+   "Costados del cuerpo y de la espalda (dorsales), hombros y pecho.",
+   "Hombros, parte alta de la espalda y core."
+  ],
+  "ar": [
+   "جانبا الجسم والظهر (العضلة الظهرية العريضة) والكتفان والصدر.",
+   "الكتفان وأعلى الظهر وعضلات الجذع."
+  ],
+  "ne": [
+   "शरीर र ढाडका छेउ (ल्याट्स), काँध र छाती।",
+   "काँध, माथिल्लो ढाड र पेट-कम्मरका मांसपेशी।"
+  ]
+ },
+ "Uttanasana": {
+  "en": [
+   "Hamstrings, calves and lower back.",
+   "Quadriceps (lift the kneecaps) and, gently, the abdominals."
+  ],
+  "fr": [
+   "Ischio-jambiers, mollets et bas du dos.",
+   "Quadriceps (en remontant les rotules) et abdominaux, en douceur."
+  ],
+  "de": [
+   "Hintere Oberschenkel (Ischiocrurale), Waden und unterer Rücken.",
+   "Quadrizeps (Kniescheiben hochziehen) und sanft die Bauchmuskeln."
+  ],
+  "es": [
+   "Isquiotibiales, gemelos y zona lumbar.",
+   "Cuádriceps (subiendo las rótulas) y abdominales, suavemente."
+  ],
+  "ar": [
+   "أوتار الركبة (العضلات الخلفية للفخذ) وعضلات الساق وأسفل الظهر.",
+   "العضلة الرباعية (مع شدّ الرضفتين للأعلى) وعضلات البطن برفق."
+  ],
+  "ne": [
+   "तिघ्राको पछाडिका मांसपेशी (ह्यामस्ट्रिङ), पिँडौला र तल्लो ढाड।",
+   "तिघ्राको अगाडिका मांसपेशी (घुँडाको चक्की माथि तान्दा) र हल्का रूपमा पेटका मांसपेशी।"
+  ]
+ },
+ "Ashwa Sanchalanasana": {
+  "en": [
+   "Hip flexors (psoas) and quadriceps of the back leg, the groin, and the chest.",
+   "Glutes and quadriceps of the front leg, and the back extensors."
+  ],
+  "fr": [
+   "Fléchisseurs de la hanche (psoas) et quadriceps de la jambe arrière, aine et poitrine.",
+   "Fessiers et quadriceps de la jambe avant, et érecteurs du rachis."
+  ],
+  "de": [
+   "Hüftbeuger (Psoas) und Quadrizeps des hinteren Beins, Leiste und Brust.",
+   "Gesäß und Quadrizeps des vorderen Beins sowie Rückenstrecker."
+  ],
+  "es": [
+   "Flexores de la cadera (psoas) y cuádriceps de la pierna trasera, ingle y pecho.",
+   "Glúteos y cuádriceps de la pierna delantera, y erectores de la columna."
+  ],
+  "ar": [
+   "العضلات المثنية للورك (البسواس) والعضلة الرباعية في الساق الخلفية، والأربية والصدر.",
+   "الأرداف والعضلة الرباعية في الساق الأمامية، والعضلات الناصبة للفقار."
+  ],
+  "ne": [
+   "पछाडिको खुट्टाको हिप फ्लेक्सर (सोआस) र तिघ्राको अगाडिका मांसपेशी, काछ र छाती।",
+   "अगाडिको खुट्टाको नितम्ब र तिघ्राका मांसपेशी, र मेरुदण्डसँगका मांसपेशी।"
+  ]
+ },
+ "Dandasana": {
+  "en": [
+   "",
+   "Core (abdominals and obliques), shoulders, chest, triceps, quadriceps and glutes."
+  ],
+  "fr": [
+   "",
+   "Sangle abdominale (abdominaux et obliques), épaules, pectoraux, triceps, quadriceps et fessiers."
+  ],
+  "de": [
+   "",
+   "Rumpf (gerade und schräge Bauchmuskeln), Schultern, Brust, Trizeps, Quadrizeps und Gesäß."
+  ],
+  "es": [
+   "",
+   "Core (abdominales y oblicuos), hombros, pecho, tríceps, cuádriceps y glúteos."
+  ],
+  "ar": [
+   "",
+   "عضلات الجذع (البطن والعضلات المائلة) والكتفان والصدر والعضلة ثلاثية الرؤوس والعضلة الرباعية والأرداف."
+  ],
+  "ne": [
+   "",
+   "पेट-कम्मर (पेट र छेउका मांसपेशी), काँध, छाती, ट्राइसेप्स, तिघ्रा र नितम्ब।"
+  ]
+ },
+ "Ashtanga Namaskara": {
+  "en": [
+   "Upper back and chest, gently.",
+   "Triceps, chest, shoulders and core, which control the lowering."
+  ],
+  "fr": [
+   "Haut du dos et poitrine, en douceur.",
+   "Triceps, pectoraux, épaules et sangle abdominale, qui contrôlent la descente."
+  ],
+  "de": [
+   "Sanft oberer Rücken und Brust.",
+   "Trizeps, Brust, Schultern und Rumpf, die das Absenken kontrollieren."
+  ],
+  "es": [
+   "Parte alta de la espalda y pecho, suavemente.",
+   "Tríceps, pecho, hombros y core, que controlan la bajada."
+  ],
+  "ar": [
+   "أعلى الظهر والصدر برفق.",
+   "العضلة ثلاثية الرؤوس والصدر والكتفان وعضلات الجذع، التي تتحكم في النزول."
+  ],
+  "ne": [
+   "माथिल्लो ढाड र छाती, हल्का रूपमा।",
+   "ट्राइसेप्स, छाती, काँध र पेट-कम्मर, जसले तल झर्दा नियन्त्रण गर्छन्।"
+  ]
+ },
+ "Bhujangasana": {
+  "en": [
+   "Abdominals, chest, front of the shoulders and hip flexors.",
+   "Back extensors, the muscles between the shoulder blades (rhomboids) and glutes."
+  ],
+  "fr": [
+   "Abdominaux, pectoraux, avant des épaules et fléchisseurs de la hanche.",
+   "Érecteurs du rachis, muscles entre les omoplates (rhomboïdes) et fessiers."
+  ],
+  "de": [
+   "Bauchmuskeln, Brust, vordere Schultern und Hüftbeuger.",
+   "Rückenstrecker, Muskeln zwischen den Schulterblättern (Rautenmuskeln) und Gesäß."
+  ],
+  "es": [
+   "Abdominales, pecho, parte delantera de los hombros y flexores de la cadera.",
+   "Erectores de la columna, músculos entre los omóplatos (romboides) y glúteos."
+  ],
+  "ar": [
+   "عضلات البطن والصدر ومقدمة الكتفين والعضلات المثنية للورك.",
+   "العضلات الناصبة للفقار، والعضلات بين لوحي الكتف (المعينية)، والأرداف."
+  ],
+  "ne": [
+   "पेट, छाती, काँधको अगाडिको भाग र हिप फ्लेक्सर।",
+   "मेरुदण्डसँगका मांसपेशी, काँधका हड्डीबीचका मांसपेशी (रम्बोइड्स) र नितम्ब।"
+  ]
+ },
+ "Adho Mukha Svanasana": {
+  "en": [
+   "Hamstrings, calves, Achilles tendons, lats and shoulders.",
+   "Shoulders, arms, upper back and quadriceps."
+  ],
+  "fr": [
+   "Ischio-jambiers, mollets, tendons d’Achille, grands dorsaux et épaules.",
+   "Épaules, bras, haut du dos et quadriceps."
+  ],
+  "de": [
+   "Hintere Oberschenkel, Waden, Achillessehnen, Latissimus und Schultern.",
+   "Schultern, Arme, oberer Rücken und Quadrizeps."
+  ],
+  "es": [
+   "Isquiotibiales, gemelos, tendones de Aquiles, dorsales y hombros.",
+   "Hombros, brazos, parte alta de la espalda y cuádriceps."
+  ],
+  "ar": [
+   "أوتار الركبة وعضلات الساق ووترا العرقوب (أخيل) والعضلة الظهرية العريضة والكتفان.",
+   "الكتفان والذراعان وأعلى الظهر والعضلة الرباعية."
+  ],
+  "ne": [
+   "ह्यामस्ट्रिङ, पिँडौला, कुर्कुच्चाको नसा (एकिलिस), ल्याट्स र काँध।",
+   "काँध, पाखुरा, माथिल्लो ढाड र तिघ्राको अगाडिका मांसपेशी।"
+  ]
+ },
+ "Ardha Uttanasana": {
+  "en": [
+   "Hamstrings and calves.",
+   "Back extensors along the whole spine, and the core."
+  ],
+  "fr": [
+   "Ischio-jambiers et mollets.",
+   "Érecteurs du rachis sur toute la colonne, et sangle abdominale."
+  ],
+  "de": [
+   "Hintere Oberschenkel und Waden.",
+   "Rückenstrecker entlang der ganzen Wirbelsäule und Rumpf."
+  ],
+  "es": [
+   "Isquiotibiales y gemelos.",
+   "Erectores de toda la columna y core."
+  ],
+  "ar": [
+   "أوتار الركبة وعضلات الساق.",
+   "العضلات الناصبة للفقار على طول العمود الفقري، وعضلات الجذع."
+  ],
+  "ne": [
+   "ह्यामस्ट्रिङ र पिँडौला।",
+   "पूरै मेरुदण्डसँगका मांसपेशी र पेट-कम्मर।"
+  ]
+ },
+ "Chaturanga Dandasana": {
+  "en": [
+   "",
+   "Triceps, chest, front of the shoulders, serratus anterior (side of the ribs), core and quadriceps."
+  ],
+  "fr": [
+   "",
+   "Triceps, pectoraux, avant des épaules, dentelé antérieur (côtés des côtes), sangle abdominale et quadriceps."
+  ],
+  "de": [
+   "",
+   "Trizeps, Brust, vordere Schultern, vorderer Sägemuskel (seitliche Rippen), Rumpf und Quadrizeps."
+  ],
+  "es": [
+   "",
+   "Tríceps, pecho, parte delantera de los hombros, serrato anterior (costado de las costillas), core y cuádriceps."
+  ],
+  "ar": [
+   "",
+   "العضلة ثلاثية الرؤوس والصدر ومقدمة الكتفين والعضلة المنشارية الأمامية (جانب الأضلاع) وعضلات الجذع والعضلة الرباعية."
+  ],
+  "ne": [
+   "",
+   "ट्राइसेप्स, छाती, काँधको अगाडिको भाग, करङछेउको मांसपेशी (सेराटस), पेट-कम्मर र तिघ्रा।"
+  ]
+ },
+ "Urdhva Mukha Svanasana": {
+  "en": [
+   "Abdominals, chest, front of the shoulders, hip flexors and the tops of the feet.",
+   "Triceps, shoulders, back extensors, glutes and quadriceps."
+  ],
+  "fr": [
+   "Abdominaux, pectoraux, avant des épaules, fléchisseurs de la hanche et dessus des pieds.",
+   "Triceps, épaules, érecteurs du rachis, fessiers et quadriceps."
+  ],
+  "de": [
+   "Bauchmuskeln, Brust, vordere Schultern, Hüftbeuger und Fußrücken.",
+   "Trizeps, Schultern, Rückenstrecker, Gesäß und Quadrizeps."
+  ],
+  "es": [
+   "Abdominales, pecho, parte delantera de los hombros, flexores de la cadera y empeines.",
+   "Tríceps, hombros, erectores de la columna, glúteos y cuádriceps."
+  ],
+  "ar": [
+   "عضلات البطن والصدر ومقدمة الكتفين والعضلات المثنية للورك وظهر القدمين.",
+   "العضلة ثلاثية الرؤوس والكتفان والعضلات الناصبة للفقار والأرداف والعضلة الرباعية."
+  ],
+  "ne": [
+   "पेट, छाती, काँधको अगाडिको भाग, हिप फ्लेक्सर र खुट्टाको माथिल्लो भाग।",
+   "ट्राइसेप्स, काँध, मेरुदण्डसँगका मांसपेशी, नितम्ब र तिघ्रा।"
+  ]
+ }
+};
+const MUSCLE_ALIAS = {"Padahastasana": "Uttanasana", "Parvatasana": "Adho Mukha Svanasana", "Tadasana": "Samasthiti"};
+const MUSCLE_UI = {"en": {"muscles": "Muscles worked", "stretches": "Stretches", "strengthens": "Strengthens", "end": "Finish (not counted)"}, "fr": {"muscles": "Muscles sollicités", "stretches": "Étire", "strengthens": "Renforce", "end": "Fin (non comptée)"}, "de": {"muscles": "Beanspruchte Muskeln", "stretches": "Dehnt", "strengthens": "Kräftigt", "end": "Ende (nicht gezählt)"}, "es": {"muscles": "Músculos trabajados", "stretches": "Estira", "strengthens": "Fortalece", "end": "Final (no se cuenta)"}, "ar": {"muscles": "العضلات المستهدفة", "stretches": "يمدّد", "strengthens": "يقوّي", "end": "النهاية (لا تُعدّ)"}, "ne": {"muscles": "काम गर्ने मांसपेशी", "stretches": "तन्काउँछ", "strengthens": "बलियो बनाउँछ", "end": "अन्त्य (गनिँदैन)"}};
+/* Traditional Ashtanga vinyasa counts for Sun Salutation A */
+const ASHTANGA_COUNT = {"1": "Ekam", "2": "Dve", "3": "Trini", "4": "Catvari", "5": "Pañca", "6": "Ṣaṭ", "7": "Sapta", "8": "Aṣṭau", "9": "Nava"};
+
+/* The 12 traditional Surya Namaskar mantras, one per Classical step: [roman, Devanagari, meanings en/fr/de/es/ar/ne] */
+const SUN_MANTRAS = [["Om Mitraya Namaha", "ॐ मित्राय नमः", ["Salutations to the friend of all", "Salut à l’ami de tous", "Gruß dem Freund aller", "Saludos al amigo de todos", "التحية لصديق الجميع", "सबैका मित्रलाई नमस्कार"]], ["Om Ravaye Namaha", "ॐ रवये नमः", ["Salutations to the shining one", "Salut au rayonnant", "Gruß dem Strahlenden", "Saludos al resplandeciente", "التحية للمُشرِق", "चम्किलोलाई नमस्कार"]], ["Om Suryaya Namaha", "ॐ सूर्याय नमः", ["Salutations to the one who stirs all to action", "Salut à celui qui éveille l’activité", "Gruß dem, der zum Handeln erweckt", "Saludos al que despierta la actividad", "التحية لمن يوقظ النشاط", "कर्ममा प्रेरित गर्नेलाई नमस्कार"]], ["Om Bhanave Namaha", "ॐ भानवे नमः", ["Salutations to the one who illumines", "Salut à celui qui illumine", "Gruß dem Leuchtenden", "Saludos al que ilumina", "التحية لمن يُنير", "उज्यालो दिनेलाई नमस्कार"]], ["Om Khagaya Namaha", "ॐ खगाय नमः", ["Salutations to the one who moves through the sky", "Salut à celui qui parcourt le ciel", "Gruß dem, der durch den Himmel zieht", "Saludos al que recorre el cielo", "التحية لمن يجوب السماء", "आकाशमा विचरण गर्नेलाई नमस्कार"]], ["Om Pushne Namaha", "ॐ पूष्णे नमः", ["Salutations to the giver of strength", "Salut à celui qui donne la force", "Gruß dem Spender der Kraft", "Saludos al que da fuerza", "التحية لواهب القوة", "शक्ति दिनेलाई नमस्कार"]], ["Om Hiranyagarbhaya Namaha", "ॐ हिरण्यगर्भाय नमः", ["Salutations to the golden cosmic self", "Salut à la matrice d’or", "Gruß dem goldenen Keim", "Saludos al germen dorado", "التحية للرحم الذهبي", "सुनौलो गर्भलाई नमस्कार"]], ["Om Marichaye Namaha", "ॐ मरीचये नमः", ["Salutations to the lord of the dawn", "Salut au seigneur de l’aube", "Gruß dem Herrn der Morgenröte", "Saludos al señor del alba", "التحية لسيّد الفجر", "बिहानीका स्वामीलाई नमस्कार"]], ["Om Adityaya Namaha", "ॐ आदित्याय नमः", ["Salutations to the son of Aditi", "Salut au fils d’Aditi", "Gruß dem Sohn der Aditi", "Saludos al hijo de Aditi", "التحية لابن أديتي", "अदितिका पुत्रलाई नमस्कार"]], ["Om Savitre Namaha", "ॐ सवित्रे नमः", ["Salutations to the giver of life", "Salut à celui qui donne la vie", "Gruß dem Lebensspender", "Saludos al que da la vida", "التحية لواهب الحياة", "जीवन दिनेलाई नमस्कार"]], ["Om Arkaya Namaha", "ॐ अर्काय नमः", ["Salutations to the one worthy of praise", "Salut à celui qui est digne de louange", "Gruß dem Preiswürdigen", "Saludos al digno de alabanza", "التحية لمن يستحق الثناء", "प्रशंसायोग्यलाई नमस्कार"]], ["Om Bhaskaraya Namaha", "ॐ भास्कराय नमः", ["Salutations to the giver of light", "Salut à celui qui donne la lumière", "Gruß dem Lichtbringer", "Saludos al que da la luz", "التحية لواهب النور", "प्रकाश दिनेलाई नमस्कार"]]];
+const COUNT_DEV = {"1": "एकम्", "2": "द्वे", "3": "त्रीणि", "4": "चत्वारि", "5": "पञ्च", "6": "षट्", "7": "सप्त", "8": "अष्टौ", "9": "नव"};
+const CHANT_UI = {"en": {"mantra": "Chant", "count": "Count (chanted)"}, "fr": {"mantra": "Mantra chanté", "count": "Compte (chanté)"}, "de": {"mantra": "Mantra", "count": "Zählung (gesungen)"}, "es": {"mantra": "Canto", "count": "Cuenta (cantada)"}, "ar": {"mantra": "الترتيل", "count": "العدّ (يُرتَّل)"}, "ne": {"mantra": "मन्त्र", "count": "गन्ती (उच्चारण)"}};
+
+/* Stick-figure drawings (side view) and which poses use them */
+const FIGURES = {"stand": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"60,19 60,44\"/><polyline points=\"60,44 60,58 60,72 65,72\"/><polyline points=\"60,24 63,35 63,46\"/><circle cx=\"60\" cy=\"13\" r=\"5.5\" class=\"fg-head\"/></svg>", "prayer": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"60,19 60,44\"/><polyline points=\"60,44 60,58 60,72 65,72\"/><polyline points=\"60,25 66,35 69,27\"/><circle cx=\"60\" cy=\"13\" r=\"5.5\" class=\"fg-head\"/></svg>", "arms_back": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"60,44 59,32 57,21\"/><polyline points=\"58,24 51,12 44,3\"/><polyline points=\"60,44 61,58 61,72 66,72\"/><circle cx=\"55\" cy=\"14\" r=\"5.5\" class=\"fg-head\"/></svg>", "arms_up": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"60,20 60,44\"/><polyline points=\"61,24 64,13 65,2\"/><polyline points=\"60,44 60,58 60,72 65,72\"/><circle cx=\"60\" cy=\"14\" r=\"5.5\" class=\"fg-head\"/></svg>", "fold": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"57,36 59,54 60,72 65,72\"/><polyline points=\"57,36 66,42 71,55\"/><polyline points=\"70,53 72,72\"/><circle cx=\"72\" cy=\"62\" r=\"5.5\" class=\"fg-head\"/></svg>", "half_lift": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"58,40 59,56 60,72 65,72\"/><polyline points=\"58,40 81,39\"/><polyline points=\"79,41 68,58\"/><circle cx=\"87\" cy=\"38\" r=\"5.5\" class=\"fg-head\"/></svg>", "lunge": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"58,52 76,54 77,72 82,72\"/><polyline points=\"58,52 38,70 24,71\"/><polyline points=\"58,52 61,39 63,28\"/><polyline points=\"62,31 70,50 74,72\"/><circle cx=\"64\" cy=\"21\" r=\"5.5\" class=\"fg-head\"/></svg>", "plank": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"20,72 55,58 83,46\"/><polyline points=\"82,47 82,72\"/><circle cx=\"89\" cy=\"41\" r=\"5.5\" class=\"fg-head\"/></svg>", "eight": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"22,70 40,72\"/><polyline points=\"40,72 52,58\"/><polyline points=\"52,58 76,69\"/><polyline points=\"74,69 66,60 76,72\"/><circle cx=\"85\" cy=\"67\" r=\"5.5\" class=\"fg-head\"/></svg>", "cobra": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"18,72 55,70\"/><polyline points=\"55,70 68,63 76,48\"/><polyline points=\"75,50 70,61 75,72\"/><circle cx=\"80\" cy=\"40\" r=\"5.5\" class=\"fg-head\"/></svg>", "down_dog": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"24,72 30,72 58,30\"/><polyline points=\"58,30 78,54 88,72\"/><circle cx=\"81\" cy=\"63\" r=\"5.5\" class=\"fg-head\"/></svg>", "chaturanga": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"20,72 54,63 81,56\"/><polyline points=\"80,72 74,63 81,56\"/><circle cx=\"88\" cy=\"52\" r=\"5.5\" class=\"fg-head\"/></svg>", "up_dog": "<svg class=\"figure\" viewBox=\"0 0 120 80\" aria-hidden=\"true\"><line x1=\"8\" y1=\"73.5\" x2=\"112\" y2=\"73.5\" class=\"fg-ground\"/><polyline points=\"18,72 55,63\"/><polyline points=\"55,63 70,53 78,40\"/><polyline points=\"77,43 77,72\"/><circle cx=\"81\" cy=\"33\" r=\"5.5\" class=\"fg-head\"/></svg>"};
+const FIG_FOR = {"sun": {"Pranamasana": "prayer", "Hasta Uttanasana": "arms_back", "Padahastasana": "fold", "Ashwa Sanchalanasana": "lunge", "Dandasana": "plank", "Ashtanga Namaskara": "eight", "Bhujangasana": "cobra", "Parvatasana": "down_dog", "Tadasana": "stand", "Samasthiti": "stand", "Urdhva Hastasana": "arms_up", "Uttanasana": "fold", "Ardha Uttanasana": "half_lift", "Chaturanga Dandasana": "chaturanga", "Urdhva Mukha Svanasana": "up_dog", "Adho Mukha Svanasana": "down_dog"}, "poses": {"Tadasana": "stand", "Uttanasana": "fold", "Ardha Uttanasana": "half_lift", "Chaturanga Dandasana": "chaturanga", "Urdhva Mukha Svanasana": "up_dog", "Adho Mukha Svanasana": "down_dog", "Bhujangasana": "cobra"}};
+/* Other names the same pose goes by in different schools */
+const ALT_NAMES = {"Hasta Uttanasana": ["Hasta Utthanasana", "Ardha Chakrasana"], "Padahastasana": ["Hasta Padasana", "Uttanasana"], "Uttanasana": ["Padahastasana"], "Urdhva Hastasana": ["Urdhva Vrksasana"], "Ashwa Sanchalanasana": ["Anjaneyasana"], "Dandasana": ["Phalakasana", "Kumbhakasana"], "Parvatasana": ["Adho Mukha Svanasana"], "Adho Mukha Svanasana": ["Parvatasana"], "Tadasana": ["Samasthiti"], "Samasthiti": ["Tadasana"], "Pranamasana": ["Namaskarasana"], "Chaturanga Dandasana": ["Chaturanga"]};
+const ALSO_UI = {"en": "Also called", "fr": "Aussi appelé", "de": "Auch genannt", "es": "También llamado", "ar": "يُسمّى أيضاً", "ne": "अर्को नाम"};
 
 /* Cheat sheet text in every language */
 const SHEET_UI = {
@@ -778,7 +1153,7 @@ const SUN_HOW = {
   "Classical (12 steps):9": ["Avancez le pied droit entre les mains, genou gauche au sol. Levez la poitrine.", "Den rechten Fuß zwischen die Hände setzen, linkes Knie am Boden. Die Brust heben.", "Lleva el pie derecho adelante entre las manos, rodilla izquierda abajo. Eleva el pecho.", "قدّم قدمك اليمنى بين يديك والركبة اليسرى على الأرض، وارفع صدرك.", "दायाँ खुट्टा हातबीच अगाडि ल्याउनुहोस्, देब्रे घुँडा भुइँमा। छाती उचाल्नुहोस्।"],
   "Classical (12 steps):10": ["Avancez le pied gauche pour rejoindre le droit et penchez-vous sur les jambes.", "Den linken Fuß zum rechten nach vorne setzen und über die Beine beugen.", "Lleva el pie izquierdo adelante junto al derecho y flexiona sobre las piernas.", "قدّم قدمك اليسرى لتلتقي باليمنى وانحنِ فوق ساقيك.", "देब्रे खुट्टा अगाडि ल्याएर दायाँसँग मिलाउनुहोस् र खुट्टामाथि झुक्नुहोस्।"],
   "Classical (12 steps):11": ["Remontez, dos long, bras au-dessus de la tête, dans une légère flexion arrière.", "Mit langer Wirbelsäule aufrichten, Arme über den Kopf, in eine sanfte Rückbeuge.", "Sube con la columna larga, brazos por encima de la cabeza, en una suave extensión hacia atrás.", "انهض بعمود فقري ممدود والذراعان فوق الرأس، في انحناء خلفي خفيف.", "ढाड लामो राखेर उठ्नुहोस्, हात टाउकोमाथि, हल्का पछाडि झुक्दै।"],
-  "Classical (12 steps):12": ["Revenez debout, paumes devant le cœur. Recommencez de l’autre côté, avec la jambe gauche aux étapes 4 et 9.", "Zurück in den Stand, Handflächen vor dem Herzen. Auf der anderen Seite wiederholen, mit dem linken Bein in Schritt 4 und 9.", "Vuelve a estar de pie con las palmas en el corazón. Repite del otro lado, con la pierna izquierda en los pasos 4 y 9.", "عُد إلى الوقوف والكفّان أمام القلب. كرّر على الجانب الآخر باستخدام الساق اليسرى في الخطوتين ٤ و٩.", "हत्केला मुटुमा राखेर फेरि उभिनुहोस्। अर्को पट्टि दोहोर्याउनुहोस्, चरण ४ र ९ मा देब्रे खुट्टा प्रयोग गरेर।"],
+  "Classical (12 steps):12": ["Redressez-vous et baissez les bras le long du corps, en posture de la montagne. Recommencez de l’autre côté, avec la jambe gauche aux étapes 4 et 9.", "Aufrichten und die Arme seitlich senken, in der Berghaltung. Auf der anderen Seite wiederholen, mit dem linken Bein in Schritt 4 und 9.", "Endereza el cuerpo y baja los brazos a los lados, en la postura de la montaña. Repite del otro lado, con la pierna izquierda en los pasos 4 y 9.", "استقم وأنزل ذراعيك إلى جانبيك في وضعية الجبل. كرّر على الجانب الآخر باستخدام الساق اليسرى في الخطوتين ٤ و٩.", "सिधा उभिनुहोस् र हात छेउमा झार्नुहोस्, पहाड आसनमा। अर्को पट्टि दोहोर्याउनुहोस्, चरण ४ र ९ मा देब्रे खुट्टा प्रयोग गरेर।"],
   "Sun Salutation A (Ashtanga):0": ["Debout, pieds joints, bras le long du corps, poids réparti sur les deux pieds.", "Mit geschlossenen Füßen stehen, Arme seitlich, Gewicht gleichmäßig auf beiden Füßen.", "De pie con los pies juntos, brazos a los lados y el peso repartido en ambos pies.", "قف والقدمان متلاصقتان والذراعان إلى جانبيك، ووزّع وزنك بالتساوي على القدمين.", "खुट्टा जोडेर, हात छेउमा राखेर, दुवै खुट्टामा बराबर भार दिएर उभिनुहोस्।"],
   "Sun Salutation A (Ashtanga):1": ["Levez les bras au-dessus de la tête, paumes jointes, et regardez vos pouces.", "Die Arme über den Kopf heben, Handflächen zusammen, und zu den Daumen schauen.", "Sube los brazos por encima de la cabeza, palmas juntas, y mira los pulgares.", "ارفع ذراعيك فوق رأسك والكفّان متلاصقتان، وانظر إلى إبهاميك.", "हत्केला जोडेर हात टाउकोमाथि उठाउनुहोस् र बूढी औंलातिर हेर्नुहोस्।"],
   "Sun Salutation A (Ashtanga):2": ["Penchez-vous en avant et posez les mains à côté des pieds.", "Nach vorne beugen und die Hände neben die Füße bringen.", "Flexiona hacia delante y lleva las manos junto a los pies.", "انحنِ إلى الأمام وضع يديك بجانب قدميك.", "अगाडि झुकेर हात खुट्टाको छेउमा राख्नुहोस्।"],
@@ -795,11 +1170,11 @@ const SUN_HOW = {
 /* Memory tricks for each whole sequence: [fr, de, es, ar, ne] (English is in SEQ_MNEMONIC) */
 const SEQ_MN_TR = {
   "Classical (12 steps)": [
-    "C’est un miroir : les étapes 9 à 12 reprennent les étapes 1 à 4 à l’envers. Au milieu : planche, huit points, cobra, chien. Règle du souffle : on s’ouvre ou on monte = inspiration, on se penche ou on descend = expiration.",
-    "Es ist ein Spiegel: Schritte 9–12 wiederholen 1–4 rückwärts. In der Mitte: Brett, acht Punkte, Kobra, Hund. Atemregel: heben oder öffnen = einatmen, beugen oder senken = ausatmen.",
-    "Es un espejo: los pasos 9 a 12 repiten los pasos 1 a 4 al revés. En el centro: plancha, ocho puntos, cobra, perro. Regla de la respiración: subir o abrir = inhalar; flexionar o bajar = exhalar.",
-    "إنها مرآة: الخطوات ٩–١٢ تكرّر الخطوات ١–٤ بالعكس. وفي الوسط: اللوح، النقاط الثماني، الكوبرا، الكلب. قاعدة التنفس: الرفع أو الانفتاح = شهيق، والانحناء أو النزول = زفير.",
-    "यो ऐनाजस्तै छ: चरण ९–१२ ले चरण १–४ लाई उल्टो क्रममा दोहोर्याउँछ। बीचमा: प्लाङ्क, आठ बिन्दु, सर्प, कुकुर। श्वासको नियम: उठ्दा वा खुल्दा = सास लिने, झुक्दा वा झर्दा = सास छोड्ने।"],
+    "Les étapes 9 à 11 refont les étapes 4, 3 et 2 à l’envers. Au milieu (5 à 8) : planche, huit points, cobra, chien. On commence en prière et on finit debout en montagne. Règle du souffle : on s’ouvre ou on monte = inspiration, on se penche ou on descend = expiration.",
+    "Schritte 9–11 gehen die Schritte 4, 3 und 2 rückwärts. In der Mitte (5–8): Brett, acht Punkte, Kobra, Hund. Du beginnst im Gebet und endest stehend im Berg. Atemregel: heben oder öffnen = einatmen, beugen oder senken = ausatmen.",
+    "Los pasos 9 a 11 repiten los pasos 4, 3 y 2 al revés. En el centro (5 a 8): plancha, ocho puntos, cobra, perro. Empiezas en oración y terminas de pie en la montaña. Regla de la respiración: subir o abrir = inhalar; flexionar o bajar = exhalar.",
+    "الخطوات ٩–١١ تعيد الخطوات ٤ و٣ و٢ بالعكس، وفي الوسط (٥–٨): اللوح، النقاط الثماني، الكوبرا، الكلب. تبدأ بالتحية وتنتهي واقفاً في وضعية الجبل. قاعدة التنفس: الرفع أو الانفتاح = شهيق، والانحناء أو النزول = زفير.",
+    "चरण ९–११ ले चरण ४, ३ र २ लाई उल्टो क्रममा दोहोर्याउँछन्। बीचमा (५–८): प्लाङ्क, आठ बिन्दु, सर्प, कुकुर। प्रणामबाट सुरु गरेर पहाड आसनमा उभिएर सकिन्छ। श्वासको नियम: उठ्दा वा खुल्दा = सास लिने, झुक्दा वा झर्दा = सास छोड्ने।"],
   "Sun Salutation A (Ashtanga)": [
     "« Lever, plier, mi-hauteur, bas, haut, bas », puis on rembobine : mi-hauteur, plier, lever, debout. Même règle du souffle : monter = inspirer, descendre = expirer.",
     "„Strecken, Beugen, Halb, Tief, Hoch, Runter“, dann zurückspulen: Halb, Beugen, Strecken, Stehen. Gleiche Atemregel: heben = einatmen, senken = ausatmen.",
@@ -843,11 +1218,24 @@ const MN_TR = {
 };
 
 
+/* ---------- Pranayama tab: extra translations ---------- */
+const PRANA_UI = {"en": {"tab": "Pranayama", "nadiCat": "Nadis & energy", "bandhaCat": "Bandhas (locks)", "what": "What it is", "title": "How the breath moves", "nadisTitle": "The three main nadis", "bandhasTitle": "The three bandhas (locks)", "ida": "left · moon · cooling", "pingala": "right · sun · warming", "sushumna": "centre · along the spine", "jal": "throat · chin lock", "udd": "belly · abdominal lock", "mula": "pelvic floor · root lock", "note": "Nadis and bandhas come from yogic tradition. Nadis describe how energy and breath are felt to move; they are not anatomical structures like nerves.", "mantraOrder": "Remember the mantra order", "syllables": "Chant just the first syllables:"}, "fr": {"tab": "Pranayama", "nadiCat": "Nadis et énergie", "bandhaCat": "Bandhas (verrous)", "what": "Ce que c’est", "title": "Le chemin du souffle", "nadisTitle": "Les trois nadis principales", "bandhasTitle": "Les trois bandhas (verrous)", "ida": "gauche · lune · rafraîchit", "pingala": "droite · soleil · réchauffe", "sushumna": "centre · le long de la colonne", "jal": "gorge · verrou du menton", "udd": "ventre · verrou abdominal", "mula": "périnée · verrou racine", "note": "Les nadis et les bandhas viennent de la tradition yogique. Les nadis décrivent la façon dont l’énergie et le souffle sont ressentis ; ce ne sont pas des structures anatomiques comme les nerfs.", "mantraOrder": "Retenir l’ordre des mantras", "syllables": "Chantez seulement les premières syllabes :"}, "de": {"tab": "Pranayama", "nadiCat": "Nadis und Energie", "bandhaCat": "Bandhas (Verschlüsse)", "what": "Was es ist", "title": "Wie der Atem fließt", "nadisTitle": "Die drei Haupt-Nadis", "bandhasTitle": "Die drei Bandhas (Verschlüsse)", "ida": "links · Mond · kühlend", "pingala": "rechts · Sonne · wärmend", "sushumna": "Mitte · entlang der Wirbelsäule", "jal": "Kehle · Kinnverschluss", "udd": "Bauch · Bauchverschluss", "mula": "Beckenboden · Wurzelverschluss", "note": "Nadis und Bandhas stammen aus der Yoga-Tradition. Nadis beschreiben, wie Energie und Atem empfunden werden; sie sind keine anatomischen Strukturen wie Nerven.", "mantraOrder": "Reihenfolge der Mantras merken", "syllables": "Sing nur die ersten Silben:"}, "es": {"tab": "Pranayama", "nadiCat": "Nadis y energía", "bandhaCat": "Bandhas (cierres)", "what": "Qué es", "title": "Cómo se mueve la respiración", "nadisTitle": "Las tres nadis principales", "bandhasTitle": "Los tres bandhas (cierres)", "ida": "izquierda · luna · refresca", "pingala": "derecha · sol · calienta", "sushumna": "centro · a lo largo de la columna", "jal": "garganta · cierre de la barbilla", "udd": "abdomen · cierre abdominal", "mula": "suelo pélvico · cierre de la raíz", "note": "Las nadis y los bandhas proceden de la tradición yóguica. Las nadis describen cómo se sienten moverse la energía y la respiración; no son estructuras anatómicas como los nervios.", "mantraOrder": "Recordar el orden de los mantras", "syllables": "Canta solo las primeras sílabas:"}, "ar": {"tab": "براناياما", "nadiCat": "النادي والطاقة", "bandhaCat": "البانداس (الأقفال)", "what": "ما هو", "title": "كيف يتحرك النَّفَس", "nadisTitle": "النادي الثلاث الرئيسية", "bandhasTitle": "البانداس الثلاثة (الأقفال)", "ida": "اليسار · القمر · مبرّدة", "pingala": "اليمين · الشمس · مدفئة", "sushumna": "الوسط · على طول العمود الفقري", "jal": "الحلق · قفل الذقن", "udd": "البطن · قفل البطن", "mula": "قاع الحوض · قفل الجذر", "note": "تأتي النادي والبانداس من تقاليد اليوغا. تصف النادي كيف يُحَسّ بحركة الطاقة والنَّفَس، وليست تراكيب تشريحية مثل الأعصاب.", "mantraOrder": "لتذكّر ترتيب المانترا", "syllables": "رتّل المقاطع الأولى فقط:"}, "ne": {"tab": "प्राणायाम", "nadiCat": "नाडी र ऊर्जा", "bandhaCat": "बन्ध (ताल्चा)", "what": "यो के हो", "title": "श्वास कसरी चल्छ", "nadisTitle": "तीन मुख्य नाडी", "bandhasTitle": "तीन बन्ध (ताल्चा)", "ida": "देब्रे · चन्द्र · शीतल", "pingala": "दायाँ · सूर्य · तातो", "sushumna": "बीच · मेरुदण्डको बाटो", "jal": "घाँटी · चिउँडो बन्ध", "udd": "पेट · पेटको बन्ध", "mula": "श्रोणि तल · मूल बन्ध", "note": "नाडी र बन्ध योग परम्पराबाट आएका हुन्। नाडीले ऊर्जा र श्वासको अनुभूति कसरी चल्छ भनेर बताउँछ; यी स्नायुजस्ता शारीरिक संरचना होइनन्।", "mantraOrder": "मन्त्रको क्रम सम्झन", "syllables": "पहिलो अक्षर मात्र उच्चारण गर्नुहोस्:"}};
+Object.assign(BREATH_HOW, {"Ida": ["Dans la tradition du yoga, le canal d’énergie qui monte le long du côté gauche de la colonne et aboutit à la narine gauche. Associé à la lune, à la fraîcheur, au repos et au calme.", "In der Yoga-Tradition der Energiekanal, der links der Wirbelsäule aufsteigt und am linken Nasenloch endet. Verbunden mit dem Mond, Kühle, Ruhe und Gelassenheit.", "En la tradición del yoga, el canal de energía que sube por el lado izquierdo de la columna y termina en la fosa nasal izquierda. Asociado con la luna, el frescor, el descanso y la calma.", "في تقاليد اليوغا، قناة الطاقة التي تصعد على الجانب الأيسر من العمود الفقري وتنتهي عند فتحة الأنف اليسرى. ترتبط بالقمر والبرودة والراحة والهدوء.", "योग परम्परामा, मेरुदण्डको देब्रेपट्टि माथि गएर देब्रे नासिकामा पुग्ने ऊर्जा नाडी। चन्द्रमा, शीतलता, विश्राम र शान्तिसँग जोडिएको।"], "Pingala": ["Dans la tradition du yoga, le canal d’énergie qui monte le long du côté droit de la colonne et aboutit à la narine droite. Associé au soleil, à la chaleur, à l’énergie et à l’action.", "In der Yoga-Tradition der Energiekanal, der rechts der Wirbelsäule aufsteigt und am rechten Nasenloch endet. Verbunden mit der Sonne, Wärme, Energie und Tatkraft.", "En la tradición del yoga, el canal de energía que sube por el lado derecho de la columna y termina en la fosa nasal derecha. Asociado con el sol, el calor, la energía y la acción.", "في تقاليد اليوغا، قناة الطاقة التي تصعد على الجانب الأيمن من العمود الفقري وتنتهي عند فتحة الأنف اليمنى. ترتبط بالشمس والدفء والطاقة والفعل.", "योग परम्परामा, मेरुदण्डको दायाँपट्टि माथि गएर दायाँ नासिकामा पुग्ने ऊर्जा नाडी। सूर्य, तातोपन, ऊर्जा र कर्मसँग जोडिएको।"], "Sushumna": ["Dans la tradition du yoga, le canal principal qui monte droit au centre de la colonne, de sa base au sommet du crâne. Ida et Pingala s’enroulent autour ; quand ils sont équilibrés, le souffle et l’esprit se stabilisent.", "In der Yoga-Tradition der Hauptkanal, der gerade durch die Mitte der Wirbelsäule vom Steiß bis zum Scheitel verläuft. Ida und Pingala winden sich um ihn; sind sie im Gleichgewicht, werden Atem und Geist ruhig.", "En la tradición del yoga, el canal principal que sube recto por el centro de la columna, desde la base hasta la coronilla. Ida y Pingala se enroscan a su alrededor; cuando están equilibrados, la respiración y la mente se serenan.", "في تقاليد اليوغا، القناة الرئيسية التي تصعد مستقيمة في وسط العمود الفقري من قاعدته حتى قمة الرأس. تلتف حولها إيدا وبينغالا، وعندما تتوازنان يستقر النَّفَس والذهن.", "योग परम्परामा, मेरुदण्डको बीचबाट फेददेखि टाउकोको टुप्पासम्म सिधा जाने मुख्य नाडी। इडा र पिङ्गला यसको वरिपरि घुम्छन्; ती सन्तुलित हुँदा श्वास र मन स्थिर हुन्छन्।"], "Mula Bandha": ["Remontez et resserrez doucement le périnée, les muscles qui servent à retenir l’urine. Maintenez légèrement en respirant normalement, puis relâchez.", "Den Beckenboden sanft anheben und nach innen ziehen – die Muskeln, mit denen man den Harnfluss stoppt. Leicht halten, normal weiteratmen, dann lösen.", "Eleva y contrae suavemente el suelo pélvico, los músculos que usarías para detener la orina. Mantén con suavidad mientras respiras con normalidad y luego suelta.", "ارفع عضلات قاع الحوض واسحبها إلى الداخل برفق، وهي العضلات التي تستخدمها لإيقاف تدفّق البول. حافظ عليها بخفّة مع تنفّس طبيعي، ثم أرخِها.", "श्रोणिको तल्लो भागका मांसपेशी (पिसाब रोक्दा प्रयोग हुने) बिस्तारै माथि र भित्र तान्नुहोस्। सामान्य सास फेर्दै हल्का थाम्नुहोस्, त्यसपछि छोड्नुहोस्।"], "Uddiyana Bandha": ["À jeun, expirez complètement et restez poumons vides. Rentrez le ventre et remontez-le sous les côtes. Relâchez le ventre avant d’inspirer à nouveau.", "Mit leerem Magen vollständig ausatmen und den Atem draußen halten. Den Bauch nach innen und unter die Rippen nach oben ziehen. Den Bauch lösen, bevor du wieder einatmest.", "Con el estómago vacío, exhala por completo y retén el aire fuera. Mete el abdomen hacia dentro y hacia arriba bajo las costillas. Suelta el abdomen antes de volver a inhalar.", "على معدة فارغة، ازفر بالكامل واحبس النَّفَس خارجاً. اسحب البطن إلى الداخل وإلى الأعلى تحت الأضلاع. أرخِ البطن قبل أن تستنشق مجدداً.", "खाली पेटमा पूरै सास छोडेर बाहिरै रोक्नुहोस्। पेटलाई भित्र र करङमुनि माथि तान्नुहोस्। फेरि सास लिनुअघि पेट खुकुलो पार्नुहोस्।"], "Jalandhara Bandha": ["Assis bien droit, allongez la nuque et descendez le menton vers le haut du sternum. Se pratique pendant la rétention ; relevez la tête avant de respirer à nouveau.", "Aufrecht sitzen, den Nacken lang machen und das Kinn zum oberen Brustbein senken. Wird beim Atemanhalten genutzt; den Kopf heben, bevor du wieder atmest.", "Siéntate erguido, alarga la nuca y baja la barbilla hacia la parte alta del esternón. Se usa al retener el aliento; levanta la cabeza antes de volver a respirar.", "اجلس مستقيماً، وأطل مؤخرة الرقبة، وأنزل ذقنك نحو أعلى عظمة الصدر. يُستخدم أثناء حبس النَّفَس، فارفع رأسك قبل أن تتنفّس مجدداً.", "सिधा बस्नुहोस्, घाँटीको पछाडिको भाग लामो पारेर चिउँडो छातीको हड्डीको माथिल्लो भागतिर झार्नुहोस्। सास रोक्दा प्रयोग गरिन्छ; फेरि सास लिनुअघि टाउको उठाउनुहोस्।"], "Maha Bandha": ["Après une expiration complète, restez poumons vides et appliquez ensemble le verrou du menton, du ventre et de la racine. Relâchez-les dans l’ordre inverse, relevez la tête, puis inspirez. À apprendre avec un enseignant.", "Nach vollständiger Ausatmung den Atem draußen halten und Kinn-, Bauch- und Wurzelverschluss zusammen setzen. In umgekehrter Reihenfolge lösen, den Kopf heben, dann einatmen. Mit einer Lehrkraft lernen.", "Tras una exhalación completa, retén el aire fuera y aplica juntos el cierre de la barbilla, del abdomen y de la raíz. Suéltalos en orden inverso, levanta la cabeza y luego inhala. Apréndelo con un profesor.", "بعد زفير كامل، احبس النَّفَس خارجاً وطبّق قفل الذقن وقفل البطن وقفل الجذر معاً. أرخِها بالترتيب المعاكس، وارفع رأسك، ثم استنشق. تعلّمه مع معلّم.", "पूरै सास छोडेपछि बाहिरै रोक्नुहोस् र चिउँडो, पेट र मूल बन्ध सँगै लगाउनुहोस्। उल्टो क्रममा खोल्नुहोस्, टाउको उठाउनुहोस्, अनि सास लिनुहोस्। शिक्षकसँग सिक्नुहोस्।"]});
+BREATH_WARN["Uddiyana Bandha"] = ["À éviter pendant la grossesse ou les règles, ou en cas d’hypertension, de problèmes cardiaques, de hernie ou d’ulcère.", "Nicht in der Schwangerschaft, während der Menstruation oder bei Bluthochdruck, Herzproblemen, Bruch oder Geschwüren.", "Evítalo durante el embarazo o la menstruación, o si tienes hipertensión, problemas cardíacos, hernia o úlceras.", "تجنّبه أثناء الحمل أو الدورة الشهرية، أو في حال ارتفاع ضغط الدم أو أمراض القلب أو الفتق أو القرحة.", "गर्भावस्था, महिनावारी, वा उच्च रक्तचाप, मुटुको समस्या, हर्निया वा अल्सर भएमा नगर्नुहोस्।"];
+BREATH_WARN["Maha Bandha"] = BREATH_WARN["Uddiyana Bandha"];
+Object.assign(MN_TR, {"Ida": ["Ida = gauche = lune : le canal frais et calme.", "Ida = links = Mond: der kühle, ruhige Kanal.", "Ida = izquierda = luna: el canal fresco y tranquilo.", "إيدا = اليسار = القمر: القناة الباردة الهادئة.", "इडा = देब्रे = चन्द्र: शीतल र शान्त नाडी।"], "Pingala": ["Pingala = droite = soleil : le canal chaud et dynamique.", "Pingala = rechts = Sonne: der warme, belebende Kanal.", "Pingala = derecha = sol: el canal cálido y energizante.", "بينغالا = اليمين = الشمس: القناة الدافئة المنشّطة.", "पिङ्गला = दायाँ = सूर्य: तातो र स्फूर्तिदायी नाडी।"], "Sushumna": ["Sushumna = le centre : le canal tranquille au milieu de la colonne.", "Sushumna = die Mitte: der stille Kanal mitten in der Wirbelsäule.", "Sushumna = el centro: el canal tranquilo en medio de la columna.", "سوشومنا = الوسط: القناة الهادئة في منتصف العمود الفقري.", "सुषुम्ना = बीच: मेरुदण्डको बीचको शान्त नाडी।"], "Mula Bandha": ["Mula = racine : le verrou à la racine du corps.", "Mula = Wurzel: der Verschluss an der Wurzel des Körpers.", "Mula = raíz: el cierre en la raíz del cuerpo.", "مولا = الجذر: القفل عند جذر الجسم.", "मूल = जरा: शरीरको जरामा लगाइने बन्ध।"], "Uddiyana Bandha": ["Uddiyana = s’envoler : le ventre s’envole sous les côtes.", "Uddiyana = emporfliegen: der Bauch fliegt unter die Rippen.", "Uddiyana = volar hacia arriba: el abdomen vuela bajo las costillas.", "أوديانا = الطيران للأعلى: يطير البطن إلى ما تحت الأضلاع.", "उड्डीयान = माथि उड्नु: पेट करङमुनि माथि उड्छ।"], "Jalandhara Bandha": ["Le menton descend vers la poitrine : c’est le verrou de la gorge.", "Das Kinn sinkt zur Brust: der Verschluss an der Kehle.", "La barbilla baja hacia el pecho: el cierre de la garganta.", "ينزل الذقن نحو الصدر: إنه قفل الحلق.", "चिउँडो छातीतिर झर्छ: घाँटीको बन्ध।"], "Maha Bandha": ["Maha = grand : les trois verrous ensemble, menton, ventre et racine.", "Maha = groß: alle drei Verschlüsse zusammen – Kinn, Bauch und Wurzel.", "Maha = grande: los tres cierres juntos: barbilla, abdomen y raíz.", "ماها = عظيم: الأقفال الثلاثة معاً، الذقن والبطن والجذر.", "महा = ठूलो: तीनै बन्ध सँगै, चिउँडो, पेट र मूल।"]});
+for (const [k, adds] of Object.entries({"Nadi Shodhana": [" Dans la tradition du yoga, elle équilibre Ida et Pingala.", " In der Yoga-Tradition gleicht sie Ida und Pingala aus.", " En la tradición del yoga, equilibra Ida y Pingala.", " وفي تقاليد اليوغا، يوازن بين إيدا وبينغالا.", " योग परम्परामा यसले इडा र पिङ्गलालाई सन्तुलनमा ल्याउँछ।"], "Surya Bhedana": [" Il agit sur Pingala, le canal droit et solaire.", " Sie wirkt über Pingala, den rechten, solaren Kanal.", " Actúa a través de Pingala, el canal derecho y solar.", " ويعمل عبر بينغالا، القناة اليمنى الشمسية.", " यसले पिङ्गला (दायाँ, सूर्य नाडी) मार्फत काम गर्छ।"], "Chandra Bhedana": [" Il agit sur Ida, le canal gauche et lunaire.", " Sie wirkt über Ida, den linken, lunaren Kanal.", " Actúa a través de Ida, el canal izquierdo y lunar.", " ويعمل عبر إيدا، القناة اليسرى القمرية.", " यसले इडा (देब्रे, चन्द्र नाडी) मार्फत काम गर्छ।"]})) BREATH_HOW[k] = BREATH_HOW[k].map((t, i) => t + adds[i]);
+CAT_TR["Nadis & energy"] = LANGS.slice(1).map(l => PRANA_UI[l].nadiCat);
+CAT_TR["Bandhas (locks)"] = LANGS.slice(1).map(l => PRANA_UI[l].bandhaCat);
+const MANTRA_ACROSTIC = "My Radiant Sun Beams Kindly, Pouring Heavenly Morning Amber So Amazingly Bright.";
+const MANTRA_SYLLABLES = "Mi · Ra · Su · Bha · Kha · Pu · Hi · Ma · A · Sa · A · Bha";
+
 /* ---------- Normalise all data ---------- */
 const TR = (map, key, en) => { const t = map[key] || ["", ""]; return { de: t[0], es: t[1] }; };
+const PRANA_CATS = new Set(["Breathing practices", "Pranayama terms", "Nadis & energy", "Bandhas (locks)"]);
 const ROOT_CARDS = RAW.map(([cat, root, dev, say, en, fr, ar, ne, found, warn]) => ({
-  tab: "roots", cat, root, dev, say, m: { en, fr, ar, ne, ...TR(TR_ROOTS, root) }, found, warn,
-  kind: cat === "Breathing practices" ? "how" : "foundIn", id: cat + ":" + root
+  tab: PRANA_CATS.has(cat) ? "prana" : "roots", cat, root, dev, say, m: { en, fr, ar, ne, ...TR(TR_ROOTS, root) }, found, warn,
+  kind: (cat === "Breathing practices" || cat === "Bandhas (locks)") ? "how" : cat === "Nadis & energy" ? "what" : "foundIn", id: cat + ":" + root
 }));
 const ROOT_BY_KEY = {};
 ROOT_CARDS.forEach(d => { ROOT_BY_KEY[d.root.toLowerCase()] = d; });
@@ -858,11 +1246,14 @@ const POSE_WORDS = {};
 POSES.forEach(p => { POSE_WORDS[p[1]] = p[8]; });
 const SUN_CARDS = SUN.map(([cat, step, root, dev, say, en, fr, ar, ne, breath, found]) => ({
   tab: "sun", cat, step, root, dev, say, m: { en, fr, ar, ne, ...TR(TR_SUN[root] ? TR_SUN : TR_POSES, root) }, breath, found,
-  words: SUN_WORDS[root] || POSE_WORDS[root] || "", id: "sun:" + cat + ":" + step
+  words: SUN_WORDS[root] || POSE_WORDS[root] || "", id: "sun:" + cat + ":" + step,
+  end: cat === "Sun Salutation A (Ashtanga)" && step === 10,
+  count: cat === "Sun Salutation A (Ashtanga)" && step !== 10 ? (ASHTANGA_COUNT[step] || "") : ""
 }));
 
 const TABS = {
-  roots: { cards: ROOT_CARDS, all: true, newCats: new Set(["Pranayama terms", "Breathing practices"]) },
+  roots: { cards: ROOT_CARDS.filter(d => d.tab === "roots"), all: true, newCats: new Set() },
+  prana: { cards: ROOT_CARDS.filter(d => d.tab === "prana"), all: true, newCats: new Set(["Nadis & energy", "Bandhas (locks)"]) },
   poses: { cards: POSE_CARDS, all: true, newCats: new Set() },
   sun:   { cards: SUN_CARDS, all: false, newCats: new Set() }
 };
@@ -878,7 +1269,7 @@ const store = {
 };
 
 const state = {
-  tab: "roots", cat: { roots: "All", poses: "All", sun: "Classical (12 steps)" }, sheetSection: "roots",
+  tab: "roots", cat: { roots: "All", poses: "All", sun: "Classical (12 steps)", prana: "All" }, sheetSection: "roots",
   dir: "san", lang: store.lang(), hideKnown: false, deck: [], i: 0,
   known: store.load(), flipped: false, overviewOpen: true
 };
@@ -897,10 +1288,76 @@ function meaningOf(d) { return d.m[state.lang]; }
 function foundText(d) {
   const l = state.lang;
   if (d.tab === "sun") return l === "en" ? d.found : SUN_HOW[d.cat + ":" + d.step][li()];
-  if (d.kind === "how") return l === "en" ? d.found : BREATH_HOW[d.root][li()];
+  if (d.kind === "how" || d.kind === "what") return l === "en" ? d.found : BREATH_HOW[d.root][li()];
   if (l === "en") return d.found;
   return FOUND_NEUTRAL[d.root] || d.found.replace(/\s*\([^)]*\)/g, "");
 }
+function musclesFor(d) {
+  const key = MUSCLE_ALIAS[d.root] || d.root;
+  return MUSCLES[key] ? MUSCLES[key][state.lang] : null;
+}
+function musclesHTML(d, compact) {
+  const m = musclesFor(d);
+  if (!m) return "";
+  const L = MUSCLE_UI[state.lang];
+  const parts = [];
+  if (m[0]) parts.push(`<div class="mus-row"><span class="mus-tag st">${esc(L.stretches)}</span>${esc(m[0])}</div>`);
+  if (m[1]) parts.push(`<div class="mus-row"><span class="mus-tag sg">${esc(L.strengthens)}</span>${esc(m[1])}</div>`);
+  return compact ? parts.join("") : `<div class="muscles"><b>${esc(L.muscles)}</b>${parts.join("")}</div>`;
+}
+function chantFor(d) {
+  if (d.tab !== "sun") return null;
+  const L = LANGS.indexOf(state.lang);
+  if (d.cat === "Classical (12 steps)" && SUN_MANTRAS[d.step - 1]) {
+    const m = SUN_MANTRAS[d.step - 1];
+    return { kind: CHANT_UI[state.lang].mantra, roman: m[0], dev: m[1], meaning: m[2][L] };
+  }
+  if (d.count) return { kind: CHANT_UI[state.lang].count, roman: d.count, dev: COUNT_DEV[d.step], meaning: String(d.step) };
+  return null;
+}
+function chantHTML(d, big) {
+  const c = chantFor(d);
+  if (!c) return "";
+  return `<div class="chant${big ? " big-chant" : ""}"><span class="chant-kind">${esc(c.kind)}</span><span class="chant-roman ltr">${esc(c.roman)}</span><span class="chant-dev" lang="sa">${esc(c.dev)}</span><span class="chant-mean">${esc(c.meaning)}</span></div>`;
+}
+/* Seated figure (side view) with optional highlight dots for the locks, and a nadi map */
+function seatedSVG(spots, breath) {
+  const pts = { jal: [63, 22], udd: [64, 40], mula: [61, 51] };
+  const chinDown = spots.includes("jal");
+  const head = chinDown ? '<circle cx="63" cy="15" r="5.5" class="fg-head"/>' : '<circle cx="60" cy="13" r="5.5" class="fg-head"/>';
+  const dots = spots.map(k => `<circle cx="${pts[k][0]}" cy="${pts[k][1]}" r="4.2" class="fg-spot"/>`).join("");
+  const waves = breath ? '<path d="M70 12q4 2 0 4M75 10q6 4 0 8" class="fg-breath"/>' : "";
+  return `<svg class="figure" viewBox="0 0 120 80" aria-hidden="true"><line x1="20" y1="65.5" x2="100" y2="65.5" class="fg-ground"/><polyline points="60,19 60,51"/><polyline points="60,51 82,58 52,63"/><polyline points="60,26 71,42 80,56"/>${head}${waves}${dots}</svg>`;
+}
+function nadiSVG(focus) {
+  const wave = sign => { let d = ""; for (let i = 0; i <= 40; i++) { const y = 148 - i * 3.1; const x = 60 + sign * 15 * Math.sin(i / 40 * Math.PI * 4); d += (i ? " L" : "M") + x.toFixed(1) + " " + y.toFixed(1); } return d; };
+  const cls = k => focus && focus !== k ? "nd dim" : "nd";
+  return `<svg class="figure nadi-map" viewBox="0 0 120 160" aria-hidden="true">
+    <circle cx="60" cy="16" r="10" class="fg-head"/>
+    <path d="${wave(-1)} L52 20" class="${cls("ida")} nd-ida"/>
+    <path d="${wave(1)} L68 20" class="${cls("pingala")} nd-pingala"/>
+    <path d="M60 150 L60 6" class="${cls("sushumna")} nd-sushumna"/>
+    <circle cx="52" cy="20" r="2.6" class="${cls("ida")} nd-ida-dot"/><circle cx="68" cy="20" r="2.6" class="${cls("pingala")} nd-pingala-dot"/></svg>`;
+}
+function figureFor(d) {
+  if (d.tab === "prana") {
+    if (d.cat === "Nadis & energy") return nadiSVG(d.root.toLowerCase());
+    if (d.cat === "Bandhas (locks)") return seatedSVG({ "Mula Bandha": ["mula"], "Uddiyana Bandha": ["udd"], "Jalandhara Bandha": ["jal"], "Maha Bandha": ["jal", "udd", "mula"] }[d.root] || [], false);
+    if (d.cat === "Breathing practices") return seatedSVG([], true);
+    return "";
+  }
+  const map = FIG_FOR[d.tab];
+  const key = map && map[d.root];
+  return key ? FIGURES[key] : "";
+}
+function altHTML(d) {
+  if (d.tab !== "sun" && d.tab !== "poses") return "";
+  const alts = ALT_NAMES[d.root];
+  if (!alts) return "";
+  return `<div class="alt-names"><span>${esc(ALSO_UI[state.lang])}</span> <span class="ltr">${esc(alts.join(" · "))}</span></div>`;
+}
+const stepMark = d => (d.step === 0 || d.end) ? "•" : d.step;
+
 function warnText(d) {
   if (!d.warn) return "";
   return state.lang === "en" ? d.warn : BREATH_WARN[d.root][li()];
@@ -936,6 +1393,38 @@ function wordsHooks(words) {
 }
 
 /* ---------- Static interface text ---------- */
+/* ---------- Light / dark switch ---------- */
+const THEME_KEY = "yoga-roots-theme-v1";
+const THEME_UI = {
+  en: { dark: "Dark mode", light: "Light mode" },
+  fr: { dark: "Mode sombre", light: "Mode clair" },
+  de: { dark: "Dunkelmodus", light: "Hellmodus" },
+  es: { dark: "Modo oscuro", light: "Modo claro" },
+  ar: { dark: "الوضع الداكن", light: "الوضع الفاتح" },
+  ne: { dark: "अँध्यारो मोड", light: "उज्यालो मोड" }
+};
+function isDark() { return document.documentElement.dataset.theme === "dark"; }
+function labelTheme() {
+  const t = THEME_UI[state.lang] || THEME_UI.en;
+  const next = isDark() ? t.light : t.dark;   // the button names what it switches to
+  $("themeLabel").textContent = next;
+  $("themeToggle").setAttribute("aria-label", next);
+  $("themeToggle").title = next;
+}
+function initTheme() {
+  $("themeToggle").onclick = () => {
+    const theme = isDark() ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    labelTheme();
+  };
+  // Until someone presses the button, follow the phone or computer setting
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => {
+    let saved = null; try { saved = localStorage.getItem(THEME_KEY); } catch (err) {}
+    if (!saved) { document.documentElement.dataset.theme = e.matches ? "dark" : "light"; labelTheme(); }
+  });
+}
+
 function applyUI() {
   const t = u();
   document.documentElement.lang = state.lang;
@@ -946,7 +1435,7 @@ function applyUI() {
   document.title = t.title;
   $("tSub1").textContent = t.sub1;
   $("tSub2").innerHTML = `<span class="ltr">Adho + Mukha + Svana + Asana</span> = ${esc(t.sub2.split("= ")[1])}`;
-  document.querySelectorAll(".tab").forEach(b => b.textContent = b.dataset.tab === "sheet" ? SHEET_UI[state.lang].tab : t.tabs[b.dataset.tab]);
+  document.querySelectorAll(".tab").forEach(b => b.querySelector(".tab-label").textContent = b.dataset.tab === "sheet" ? SHEET_UI[state.lang].tab : b.dataset.tab === "prana" ? PRANA_UI[state.lang].tab : t.tabs[b.dataset.tab]);
   $("tLang").textContent = t.lang;
   $("dirSan").textContent = t.dirSan;
   $("dirEng").textContent = t.dirEng;
@@ -955,6 +1444,7 @@ function applyUI() {
   $("tHideKnown").textContent = t.hideKnown;
   $("footer").innerHTML = t.footer.map(esc).join("<br>");
   document.querySelectorAll("#langSeg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === state.lang));
+  labelTheme();
 }
 
 function buildLangSeg() {
@@ -975,10 +1465,11 @@ function stageHTML() {
       </div>
     </div>
     <div class="controls">
-      <button class="btn icon" id="prev" aria-label="Previous">${state.lang === "ar" ? "→" : "←"}</button>
-      <button class="btn learning" id="learning"></button>
-      <button class="btn know" id="know"></button>
-      <button class="btn icon" id="next" aria-label="Next">${state.lang === "ar" ? "←" : "→"}</button>
+      <button class="btn know" id="know"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg><span id="knowLbl"></span></button>
+      <button class="btn learning" id="learning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg><span id="learningLbl"></span></button>
+      <span class="controls-spacer"></span>
+      <button class="btn icon" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+      <button class="btn icon" id="next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
     </div>
     <div class="keys" id="tKeys"></div>`;
 }
@@ -1033,8 +1524,8 @@ function render() {
   if (!$("card")) { $("stage").innerHTML = stageHTML(); wireStage(); }
   $("tHint").textContent = t.hint;
   $("kb1").textContent = $("kb2").textContent = t.knownBadge;
-  $("learning").textContent = t.learning;
-  $("know").textContent = t.know;
+  $("learningLbl").textContent = t.learning;
+  $("knowLbl").textContent = t.know;
   $("tKeys").innerHTML = `<kbd>Space</kbd> ${esc(t.keys[0])} · <kbd>←</kbd> <kbd>→</kbd> ${esc(t.keys[1])} · <kbd>K</kbd> ${esc(t.keys[2])} · <kbd>L</kbd> ${esc(t.keys[3])}`;
 
   const d = state.deck[state.i];
@@ -1042,20 +1533,21 @@ function render() {
   setFlip(false);
   let label = catName(d.cat, state.lang);
   if (d.tab === "sun") {
-    const hasStart = SUN_CARDS.some(x => x.cat === d.cat && x.step === 0);
-    const n = SUN_CARDS.filter(x => x.cat === d.cat).length - (hasStart ? 1 : 0);
-    label += " · " + (d.step === 0 ? t.start : fmt(t.step, { s: d.step, n }));
+    const n = SUN_CARDS.filter(x => x.cat === d.cat && x.step > 0 && !x.end).length;
+    label += " · " + (d.step === 0 ? t.start : d.end ? MUSCLE_UI[state.lang].end : fmt(t.step, { s: d.step, n })) + (d.count ? " · " + d.count : "");
   }
   $("fCat").textContent = $("bCat").textContent = label;
   $("card").classList.toggle("is-known", state.known.has(d.id));
+  $("know").classList.toggle("on", state.known.has(d.id));
 
   const breath = d.breath ? `<div><span class="${breathClass(d.breath)}">${esc(breathText(d.breath))}</span></div>` : "";
+  const fig = figureFor(d) ? `<div class="fig-wrap">${figureFor(d)}</div>` : "";
   const sanskrit = `<div class="big ltr">${esc(d.root)}</div><div class="deva" lang="sa">${esc(d.dev)}</div><div class="say ltr">${esc(d.say)}</div>`;
 
   // Detail block: found in / how to do it / word by word
   let detail = "";
-  if (d.tab === "roots") {
-    detail = `<div class="found"><b>${esc(d.kind === "how" ? t.how : t.foundIn)}</b>${esc(foundText(d))}${d.warn ? `<span class="warn">${esc(warnText(d))}</span>` : ""}</div>`;
+  if (d.tab === "roots" || d.tab === "prana") {
+    detail = `<div class="found"><b>${esc(d.kind === "how" ? t.how : d.kind === "what" ? PRANA_UI[state.lang].what : t.foundIn)}</b>${esc(foundText(d))}${d.warn ? `<span class="warn">${esc(warnText(d))}</span>` : ""}</div>`;
     const h = hookFor(d.root);
     if (h) detail += `<div class="hooks"><b>${esc(t.hook)}</b>${esc(h)}</div>`;
   } else if (d.tab === "poses") {
@@ -1063,16 +1555,18 @@ function render() {
     const hs = wordsHooks(d.words);
     if (hs.length) detail += `<div class="hooks"><b>${esc(t.hooks)}</b><ul>${hs.join("")}</ul></div>`;
   } else {
-    detail = `<div class="found"><b>${esc(t.howMove)}</b>${esc(foundText(d))}</div>`;
+    detail = chantHTML(d, false) + `<div class="found"><b>${esc(t.howMove)}</b>${esc(foundText(d))}</div>` + musclesHTML(d);
     if (d.words) detail += `<div class="found"><b>${esc(t.words)}</b>${esc(wordsText(d.words))}</div>`;
+    const sh = d.words ? wordsHooks(d.words) : [];
+    if (sh.length) detail += `<div class="hooks"><b>${esc(t.hooks)}</b><ul>${sh.join("")}</ul></div>`;
   }
 
   if (state.dir === "san") {
-    $("frontBody").innerHTML = sanskrit + breath;
+    $("frontBody").innerHTML = fig + sanskrit + altHTML(d) + breath + chantHTML(d, true);
     $("backBody").innerHTML = meaningHTML(d) + `<div class="root-small">${ltr(d.root)} · <span class="d">${esc(d.dev)}</span> · ${ltr(d.say)}</div>` + breath + detail;
   } else {
-    $("frontBody").innerHTML = meaningHTML(d) + breath;
-    $("backBody").innerHTML = sanskrit + breath + detail;
+    $("frontBody").innerHTML = fig + meaningHTML(d) + breath + chantHTML(d, true);
+    $("backBody").innerHTML = sanskrit + altHTML(d) + breath + detail;
   }
 }
 
@@ -1097,8 +1591,42 @@ function mark(isKnown) {
 }
 
 /* ---------- Sun Salutation overview (one card with every step) ---------- */
+function buildPranaOverview() {
+  const P = PRANA_UI[state.lang];
+  const t = u();
+  $("overviewWrap").innerHTML = `
+    <button class="ghost overview-toggle" id="ovToggle" aria-expanded="${state.overviewOpen}">${esc((state.overviewOpen ? "− " : "+ ") + P.title)}</button>
+    ${state.overviewOpen ? `
+    <div class="overview prana-map">
+      <div class="overview-head"><h2>${esc(P.title)}</h2></div>
+      <div class="map-grid">
+        <div class="map-col">
+          <div class="map-fig tall">${nadiSVG("")}</div>
+          <div><h3>${esc(P.nadisTitle)}</h3>
+            <ul class="legend">
+              <li><span class="sw sw-ida"></span><b class="ltr">Ida</b> ${esc(P.ida)}</li>
+              <li><span class="sw sw-pingala"></span><b class="ltr">Pingala</b> ${esc(P.pingala)}</li>
+              <li><span class="sw sw-sushumna"></span><b class="ltr">Sushumna</b> ${esc(P.sushumna)}</li>
+            </ul></div>
+        </div>
+        <div class="map-col">
+          <div class="map-fig">${seatedSVG(["jal", "udd", "mula"], false)}</div>
+          <div><h3>${esc(P.bandhasTitle)}</h3>
+            <ul class="legend">
+              <li><span class="sw sw-spot"></span><b class="ltr">Jalandhara</b> ${esc(P.jal)}</li>
+              <li><span class="sw sw-spot"></span><b class="ltr">Uddiyana</b> ${esc(P.udd)}</li>
+              <li><span class="sw sw-spot"></span><b class="ltr">Mula</b> ${esc(P.mula)}</li>
+            </ul></div>
+        </div>
+      </div>
+      <p class="map-note">${esc(P.note)}</p>
+    </div>` : ""}`;
+  $("ovToggle").onclick = () => { state.overviewOpen = !state.overviewOpen; buildPranaOverview(); };
+}
+
 function buildOverview() {
   const wrap = $("overviewWrap");
+  if (state.tab === "prana") { buildPranaOverview(); return; }
   if (state.tab !== "sun") { wrap.innerHTML = ""; return; }
   const t = u();
   const seq = state.cat.sun;
@@ -1111,11 +1639,12 @@ function buildOverview() {
     <div class="overview">
       <div class="overview-head"><h2>${esc(catName(seq, l))}</h2><span class="note">${esc(t.tapStep)}</span></div>
       <div class="seq-trick"><b>${esc(t.hook)}</b>${esc(trick)}</div>
+      ${seq === "Classical (12 steps)" ? `<div class="seq-trick mantra-trick"><b>${esc(PRANA_UI[l].mantraOrder)}</b>${esc(PRANA_UI[l].syllables)} <span class="ltr syl">${esc(MANTRA_SYLLABLES)}</span>${l === "en" ? `<br>${esc(MANTRA_ACROSTIC)}` : ""}</div>` : ""}
       <ol class="steps">
         ${steps.map(d => `
           <li data-id="${esc(d.id)}">
-            <span class="n">${d.step === 0 ? "•" : d.step}</span>
-            <span><span class="nm ltr">${esc(d.root)}</span><span class="en" lang="${l}">${esc(meaningOf(d))}</span></span>
+            <span class="n">${stepMark(d)}</span>
+            <span class="ov-main">${figureFor(d) ? `<span class="ov-fig">${figureFor(d)}</span>` : ""}<span><span class="nm ltr">${esc(d.root)}</span>${chantFor(d) ? `<span class="cnt ltr">${esc(chantFor(d).roman)}</span>` : ""}<span class="en" lang="${l}">${esc(meaningOf(d))}</span></span></span>
             <span class="${breathClass(d.breath)}">${esc(breathText(d.breath))}</span>
           </li>`).join("")}
       </ol>
@@ -1128,14 +1657,22 @@ function buildOverview() {
 }
 
 /* ---------- Chips, tabs, controls ---------- */
+/* Category chips are drawn as round "stories": a ring, an initial, and a label underneath */
+function storyChip(label, initial, pressed, isNew) {
+  const b = document.createElement("button");
+  b.className = "chip story" + (isNew ? " new" : "");
+  b.setAttribute("aria-pressed", pressed);
+  b.innerHTML = `<span class="story-ring"><span class="story-face">${esc(initial)}</span></span><span class="story-label">${esc(label)}</span>`;
+  return b;
+}
+const initialOf = s => (s.trim().replace(/^ال/, "").match(/[\p{L}\p{N}][\p{M}]*/u) || ["•"])[0];
+
 function buildChips() {
   if (state.tab === "sheet") {
     $("chips").innerHTML = "";
-    ["roots", "poses", "sun"].forEach(sec => {
-      const b = document.createElement("button");
-      b.className = "chip";
-      b.textContent = u().tabs[sec];
-      b.setAttribute("aria-pressed", sec === state.sheetSection);
+    ["roots", "poses", "sun", "prana"].forEach(sec => {
+      const secName = sec === "prana" ? PRANA_UI[state.lang].tab : u().tabs[sec];
+      const b = storyChip(secName, initialOf(secName), sec === state.sheetSection, false);
       b.onclick = () => { state.sheetSection = sec; buildChips(); buildSheet(); };
       $("chips").appendChild(b);
     });
@@ -1144,11 +1681,9 @@ function buildChips() {
   const t = TABS[state.tab];
   $("chips").innerHTML = "";
   t.cats.forEach(c => {
-    const b = document.createElement("button");
-    b.className = "chip" + (t.newCats.has(c) ? " new" : "");
+    const label = c === "All" ? `${u().all} · ${t.cards.length}` : catName(c, state.lang);
+    const b = storyChip(label, c === "All" ? "ॐ" : initialOf(catName(c, state.lang)), c === state.cat[state.tab], t.newCats.has(c));
     b.dataset.new = { en: "new", fr: "nouveau", de: "neu", es: "nuevo", ar: "جديد", ne: "नयाँ" }[state.lang];
-    b.textContent = c === "All" ? `${u().all} (${t.cards.length})` : catName(c, state.lang);
-    b.setAttribute("aria-pressed", c === state.cat[state.tab]);
     b.onclick = () => {
       state.cat[state.tab] = c;
       $("chips").querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
@@ -1202,23 +1737,36 @@ function buildSheet() {
   const tb = TABS[sec];
   const groups = tb.cats.filter(c => c !== "All");
   const isSun = sec === "sun";
-  const lastHeadFor = g => sec === "poses" ? t.words : (isSun ? t.howMove : (g === "Breathing practices" ? t.how : t.foundIn));
+  const lastHeadFor = g => sec === "poses" ? t.words : (isSun ? t.howMove : ((g === "Breathing practices" || g === "Bandhas (locks)") ? t.how : g === "Nadis & energy" ? PRANA_UI[l].what : t.foundIn));
   const decodeParts = ["parivrtta", "ardha", "chandra", "asana"].map(w => `${w} (${wordMeaning(w)})`).join(" + ");
 
   const tables = groups.map(g => {
     const rows = tb.cards.filter(d => d.cat === g);
     const last = lastHeadFor(g);
+    if (isSun) {
+      return `
+      <h3>${esc(catName(g, l))}</h3>
+      <div class="tbl"><table class="sheet-table sun-table">
+        <thead><tr><th>#</th><th>${esc(t.colSanskrit)}</th><th>${esc(t.colMeaning)} · ${esc(t.colBreath)}</th><th>${esc(last)} · ${esc(MUSCLE_UI[l].muscles)}</th></tr></thead>
+        <tbody>${rows.map(d => `
+          <tr>
+            <td data-label="#">${stepMark(d)}</td>
+            <td class="r">${figureFor(d) ? `<span class="sheet-fig">${figureFor(d)}</span>` : ""}<span class="ltr">${esc(d.root)}</span><span class="d" lang="sa">${esc(d.dev)}</span><span class="say-sm ltr">${esc(d.say)}</span>${ALT_NAMES[d.root] ? `<span class="sheet-alt">${esc(ALSO_UI[l])}: <span class="ltr">${esc(ALT_NAMES[d.root].join(" · "))}</span></span>` : ""}${chantFor(d) ? `<span class="sheet-chant"><span class="ltr">${esc(chantFor(d).roman)}</span><span lang="sa">${esc(chantFor(d).dev)}</span><span>${esc(chantFor(d).meaning)}</span></span>` : ""}</td>
+            <td data-label="${esc(t.colMeaning)}" lang="${l}">${esc(meaningOf(d))}<div><span class="${breathClass(d.breath)}">${esc(breathText(d.breath))}</span></div></td>
+            <td data-label="${esc(last)}">${esc(foundText(d))}<div class="mus-cell">${musclesHTML(d, true)}</div></td>
+          </tr>`).join("")}
+        </tbody>
+      </table></div>`;
+    }
     return `
       <h3>${esc(catName(g, l))}</h3>
       <div class="tbl"><table class="sheet-table">
-        <thead><tr>${isSun ? "<th>#</th>" : ""}<th>${esc(t.colSanskrit)}</th><th>${esc(t.colSay)}</th><th>${esc(t.colMeaning)}</th>${isSun ? `<th>${esc(t.colBreath)}</th>` : ""}<th>${esc(last)}</th></tr></thead>
+        <thead><tr><th>${esc(t.colSanskrit)}</th><th>${esc(t.colSay)}</th><th>${esc(t.colMeaning)}</th><th>${esc(last)}</th></tr></thead>
         <tbody>${rows.map(d => `
           <tr>
-            ${isSun ? `<td data-label="#">${d.step === 0 ? "•" : d.step}</td>` : ""}
             <td class="r"><span class="ltr">${esc(d.root)}</span><span class="d" lang="sa">${esc(d.dev)}</span></td>
             <td class="s" data-label="${esc(t.colSay)}"><span class="ltr">${esc(d.say)}</span></td>
             <td data-label="${esc(t.colMeaning)}" lang="${l}">${esc(meaningOf(d))}</td>
-            ${isSun ? `<td data-label="${esc(t.colBreath)}"><span class="${breathClass(d.breath)}">${esc(breathText(d.breath))}</span></td>` : ""}
             <td data-label="${esc(last)}">${esc(sec === "poses" ? wordsText(d.words) : foundText(d))}${d.warn ? `<br><span class="warn">${esc(warnText(d))}</span>` : ""}</td>
           </tr>`).join("")}
         </tbody>
@@ -1228,7 +1776,7 @@ function buildSheet() {
   $("sheet").innerHTML = `
     <div class="sheet-wrap sheet">
       <div class="sheet-head">
-        <h2>${esc(t.tabs[sec])}</h2>
+        <h2>${esc(sec === "prana" ? PRANA_UI[l].tab : t.tabs[sec])}</h2>
         <button class="ghost sheet-print" id="printSheet">${esc(sh.print)}</button>
       </div>
       <p class="sheet-lead">${esc(sh.lead)}</p>
@@ -1241,5 +1789,6 @@ function buildSheet() {
 }
 
 buildLangSeg();
+initTheme();
 applyUI();
 setTab("roots");
